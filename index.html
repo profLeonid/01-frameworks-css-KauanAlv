@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BulmaCSS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+</head>
+
+<body class="font-family: Inter, sans-serif">
+    <section class="hero is-fullheight hero-senai has-background-danger-45">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+
+                <div class="mb-4 is-size-4-mobile is-size-2-tablet is-size-2-desktop">
+                    <img class="logo-senai" src="./img/logo-senai-1.png" alt="logo do senai">
+                </div>
+
+                <div
+                    class="is-flex is-justify-content-center is-align-items-center is-size-3-mobile is-size-2-tablet is-size-2-desktop has-text-white mb-5 frase-1">
+                    <div class="mr-2">aprende</div>
+                    <div class="has-background-white has-text-danger-45 px-2">fazendo</div>
+                </div>
+                <div
+                    class="is-flex is-justify-content-center is-align-items-center is-size-3-mobile is-size-2-tablet is-size-2-desktop has-text-white frase-2">
+                    <div class="mr-2">faz</div>
+                    <div class="has-background-white has-text-danger-45 px-2">sabendo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <style>
+        .logo-senai {
+            width: 410px;
+        }
+
+        .frase-1 {
+            padding-right: 9.6rem;
+        }
+
+        .frase-2 {
+            padding-left: 3.8rem;
+        }
+
+        @media(max-width: 480px) {
+            .frase-1 {
+                padding-left: 4rem;
+            }
+        }
+    </style>
+</body>
+
+</html>
